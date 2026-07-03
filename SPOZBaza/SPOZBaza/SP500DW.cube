@@ -1,0 +1,409 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="2d1d0d3e-0e34-4d2e-9aab-19d8f068c8f3" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>SP500DW</ID>
+  <Name>SP500DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="4" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-912" scrolltop="-6589" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="34872" y="16589" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="sp500_index" left="9519" top="-2196" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000057070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_sp500_index" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="sp500_companies" left="17265" top="-2249" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="4022" height="7645" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b60f0000dd1d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_sp500_companies" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="sp500_stocks" left="25768" top="-2990" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="4419" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000043110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_sp500_stocks" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-912</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-6589</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>9519</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-2990</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="f7ec6f32-695f-4f06-87ce-f3e1d99f5d0a">
+      <ID>Sp500 Companies</ID>
+      <Name>Sp500 Companies</Name>
+      <DimensionID>Sp500 Companies</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="95cc7798-3e85-4743-b89e-268555f449fb">
+          <AttributeID>Exchange</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="7dd748ee-8806-4be5-92c2-c567d8eb9a08">
+      <ID>Sp500 Index</ID>
+      <Name>Sp500 Index</Name>
+      <DimensionID>Sp500 Index</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="00ecbcc9-243f-48fb-94d0-ab333ca9bd08">
+          <AttributeID>Column1</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="1f3db377-7698-4b69-b1af-3fdd829acb3c">
+      <ID>Sp500 Stocks</ID>
+      <Name>Sp500 Stocks</Name>
+      <DimensionID>Sp500 Stocks</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="958d1566-3fa2-43b8-ab74-161eeb03a956">
+          <AttributeID>Date</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="6ba73f82-ae99-4256-87e3-e17fe1bd7fc1">
+      <ID>Sp500 Companies</ID>
+      <Name>Sp500 Companies</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="8c2b7d12-6cb4-463d-9aed-5c4965494b5a">
+          <ID>Currentprice</ID>
+          <Name>Currentprice</Name>
+          <Source dwd:design-time-name="abe69e28-13bf-49fd-b2bd-3051e009d1a1">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="eae24a0c-8d50-465e-936a-63c1693002c5">
+              <TableID>dbo_sp500_companies</TableID>
+              <ColumnID>Currentprice</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="3b9efcf5-7289-4d02-a493-6c03ddefe05c">
+          <ID>Marketcap</ID>
+          <Name>Marketcap</Name>
+          <Source dwd:design-time-name="08721994-364f-4f26-b76e-104583ad0286">
+            <DataType>BigInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9bac74f3-993e-4aa6-b47b-fd7db7d28eff">
+              <TableID>dbo_sp500_companies</TableID>
+              <ColumnID>Marketcap</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5e288045-4eff-48d9-bf53-16cbdb488ade">
+          <ID>Ebitda</ID>
+          <Name>Ebitda</Name>
+          <Source dwd:design-time-name="aa521a89-5921-41ae-9311-eca2cf756a6d">
+            <DataType>BigInt</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="3d55bc6f-902b-4d70-b15b-742c5a8c11ad">
+              <TableID>dbo_sp500_companies</TableID>
+              <ColumnID>Ebitda</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="35c311c3-67d1-4212-8df8-075b6e357f3a">
+          <ID>Revenuegrowth</ID>
+          <Name>Revenuegrowth</Name>
+          <Source dwd:design-time-name="414b329f-32f1-4041-a972-549b2f30949a">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ba6d4e0a-468d-4995-897d-414ce8334dc5">
+              <TableID>dbo_sp500_companies</TableID>
+              <ColumnID>Revenuegrowth</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1f25f5c1-553c-408a-905a-c278386ac98b">
+          <ID>Fulltimeemployees</ID>
+          <Name>Fulltimeemployees</Name>
+          <Source dwd:design-time-name="259fa3f9-8520-44f1-8510-ff08731b54d9">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="43f82fa0-fefd-451f-ba52-3f951f8e9c40">
+              <TableID>dbo_sp500_companies</TableID>
+              <ColumnID>Fulltimeemployees</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="a53907ad-1b04-4908-8b5c-0eaf69761d21">
+          <ID>Weight</ID>
+          <Name>Weight</Name>
+          <Source dwd:design-time-name="4e017a53-e4c8-4792-bb52-0e31cb5af5e9">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f5bc1825-f276-42c6-a5f2-256bb9828c00">
+              <TableID>dbo_sp500_companies</TableID>
+              <ColumnID>Weight</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="35e25578-1268-42a5-b9e3-3232d13ad9ed">
+          <ID>Sp500 Companies Count</ID>
+          <Name>Sp500 Companies Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="f164ace4-ac0c-4243-b95c-9466a7280a40">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="07af93fc-77a8-4c2f-85f8-ad0a3b452b6b">
+              <TableID>dbo_sp500_companies</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6d60cf6c-3c85-45c0-a067-facdff0847c6">
+          <CubeDimensionID>Sp500 Companies</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="efa0c739-e86d-4fdb-a2d4-d15b1432c035">
+              <AttributeID>Exchange</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="8f4dde24-caf2-4e0d-a989-b2edbbf1507a">
+                  <DataType>WChar</DataType>
+                  <DataSize>50</DataSize>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="580c8cee-c6f3-442d-9f59-4fe099c5414c">
+                    <TableID>dbo_sp500_companies</TableID>
+                    <ColumnID>Exchange</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="053d2259-7b8e-4027-a49c-e5bcde8fc491">
+      <ID>Sp500 Index</ID>
+      <Name>Sp500 Index</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="3a1304d5-e542-42f0-8e78-4664d9a88efa">
+          <ID>Column2</ID>
+          <Name>Column2</Name>
+          <Source dwd:design-time-name="e2a087b7-f516-4475-8f01-bf7449c7c768">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="aafb0ec3-3864-428c-8392-06517c5858e9">
+              <TableID>dbo_sp500_index</TableID>
+              <ColumnID>column2</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="8869a95a-282f-4d32-847c-71b8c4542833">
+          <ID>Sp500 Index Count</ID>
+          <Name>Sp500 Index Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="9fba03d2-6809-4a9c-b03a-0d6fa73518f8">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="3231024d-deb1-4bfd-a90e-66d00dd8fc8f">
+              <TableID>dbo_sp500_index</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="abafa91b-7b95-4b60-9c70-39d63a92fc49">
+          <CubeDimensionID>Sp500 Index</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b061f1cb-451d-4b3d-9302-cccffe4dc865">
+              <AttributeID>Column1</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="29d03f02-7e3f-45c7-a29e-dd18de0c4bd7">
+                  <DataType>Date</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="75d3f6ed-5a4b-4593-89f7-62edc1b46a5a">
+                    <TableID>dbo_sp500_index</TableID>
+                    <ColumnID>column1</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="3a6c7cd1-dea5-433c-8218-b3dfa6705117">
+      <ID>Sp500 Stocks</ID>
+      <Name>Sp500 Stocks</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="dcba4cfc-48eb-4bdb-8737-ec82a7078c52">
+          <ID>Adj Close</ID>
+          <Name>Adj Close</Name>
+          <Source dwd:design-time-name="7876e34b-d24c-4326-9788-73917196d67c">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f8568fb7-693f-4dbc-a543-928245033e89">
+              <TableID>dbo_sp500_stocks</TableID>
+              <ColumnID>Adj_Close</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="512bcffe-1be7-45b3-a211-d72136f619a9">
+          <ID>Close</ID>
+          <Name>Close</Name>
+          <Source dwd:design-time-name="80fa7099-10e6-44bc-af99-e747d9a9b768">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5b19742d-5e6d-440d-9be2-04bc3f198568">
+              <TableID>dbo_sp500_stocks</TableID>
+              <ColumnID>Close</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="06939fb4-9349-440f-a250-f14f32bfab90">
+          <ID>High</ID>
+          <Name>High</Name>
+          <Source dwd:design-time-name="c8423e18-a03c-4719-9c23-944d6b3c8ece">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5ded6e2e-c6d8-4858-a2e6-64fc86088d1a">
+              <TableID>dbo_sp500_stocks</TableID>
+              <ColumnID>High</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="48fca873-39b6-48cc-912c-a0f6dfb22484">
+          <ID>Low</ID>
+          <Name>Low</Name>
+          <Source dwd:design-time-name="5d2bf0e3-8adc-4e8e-a01e-8d59e8e3a047">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="00957fb4-a6b4-47a8-9044-127178f038bd">
+              <TableID>dbo_sp500_stocks</TableID>
+              <ColumnID>Low</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="298e60ce-dee7-4d49-9733-866f24b0c46d">
+          <ID>Open</ID>
+          <Name>Open</Name>
+          <Source dwd:design-time-name="1fb52ae4-689e-42b7-bbfe-31d4294bf516">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="77108e06-36da-4eea-ac8e-2ee821d5dfb5">
+              <TableID>dbo_sp500_stocks</TableID>
+              <ColumnID>Open</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="ac1e427d-03ae-4373-a476-2578e05dec42">
+          <ID>Volume</ID>
+          <Name>Volume</Name>
+          <Source dwd:design-time-name="06c145b4-8b09-472e-9dbc-277771c90226">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="12b9e691-3db3-4bfd-bf0d-e803a3941719">
+              <TableID>dbo_sp500_stocks</TableID>
+              <ColumnID>Volume</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="23ea97f9-8db1-4c27-8abb-7e850aa30a30">
+          <ID>Sp500 Stocks Count</ID>
+          <Name>Sp500 Stocks Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="2b47b827-7506-4316-9969-6af4063d4c15">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="110ce946-b9d4-4bdd-8d5a-e9e33518e727">
+              <TableID>dbo_sp500_stocks</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="68d63ede-3048-4a95-81ce-565033ec9155">
+          <CubeDimensionID>Sp500 Stocks</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="883f0b9e-cbe8-4a2d-91ca-69c40bbd640e">
+              <AttributeID>Date</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="efee3d90-f751-407b-b0f9-f989fa635d0f">
+                  <DataType>Date</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5ae51b98-d80c-4b38-b1ed-10e6f03f6575">
+                    <TableID>dbo_sp500_stocks</TableID>
+                    <ColumnID>Date</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="7cdf360b-9e1e-423f-a17b-6f1e4f40a6b0">
+    <DataSourceViewID>SP500DW</DataSourceViewID>
+  </Source>
+</Cube>

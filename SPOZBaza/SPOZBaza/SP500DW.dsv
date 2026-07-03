@@ -1,0 +1,162 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="7a5375c2-2f04-4d81-9072-963182cfe31a" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>SP500DW</ID>
+  <Name>SP500DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:NameMatchingCriteria</Name>
+      <Value>1</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>SP500DW</DataSourceID>
+  <Schema>
+    <xs:schema id="SP500DW" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="SP500DW" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="e6ba7471-8b2b-41b3-9399-bf885ec91fff">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_sp500_companies" msprop:DbTableName="sp500_companies" msprop:FriendlyName="sp500_companies" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="612f1fe6-fa4d-4806-bbaa-983330330636">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Exchange" msprop:FriendlyName="Exchange" msprop:DbColumnName="Exchange" msprop:design-time-name="3844801b-fce6-40ce-8579-befce5c7f6f6">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Symbol" msprop:FriendlyName="Symbol" msprop:DbColumnName="Symbol" msprop:design-time-name="3f36a575-ae35-41d0-ac03-7bf4b6811f5f">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Shortname" msprop:FriendlyName="Shortname" msprop:DbColumnName="Shortname" msprop:design-time-name="3a92f3d8-0d75-458d-9bbe-8008a7a0479c">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Longname" msprop:FriendlyName="Longname" msprop:DbColumnName="Longname" msprop:design-time-name="497e6ac9-def8-4f83-b934-185ae3caa5b5">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Sector" msprop:FriendlyName="Sector" msprop:DbColumnName="Sector" msprop:design-time-name="1cb8d57b-e4c9-4248-9615-e37e192145e0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Industry" msprop:FriendlyName="Industry" msprop:DbColumnName="Industry" msprop:design-time-name="cb613559-71ed-4c32-92ad-78deb1d9f66c">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Currentprice" msprop:FriendlyName="Currentprice" msprop:DbColumnName="Currentprice" msprop:design-time-name="77459cd1-a136-4514-95d5-686d8f7a1846" type="xs:double" />
+                  <xs:element name="Marketcap" msprop:FriendlyName="Marketcap" msprop:DbColumnName="Marketcap" msprop:design-time-name="5d5edb39-85ea-4890-b41f-81685e8c8bea" type="xs:long" />
+                  <xs:element name="Ebitda" msprop:FriendlyName="Ebitda" msprop:DbColumnName="Ebitda" msprop:design-time-name="ca7a7869-16d4-4d55-a6c7-675723a69041" type="xs:long" minOccurs="0" />
+                  <xs:element name="Revenuegrowth" msprop:FriendlyName="Revenuegrowth" msprop:DbColumnName="Revenuegrowth" msprop:design-time-name="a23a5b03-fa94-4b45-b2ec-aa7f359da6fb" type="xs:double" minOccurs="0" />
+                  <xs:element name="City" msprop:FriendlyName="City" msprop:DbColumnName="City" msprop:design-time-name="9e8a57b6-4704-4c1f-a474-3e20437424e5">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="State" msprop:FriendlyName="State" msprop:DbColumnName="State" msprop:design-time-name="7e0c19bf-2128-4332-a9b9-06862816107d" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Country" msprop:FriendlyName="Country" msprop:DbColumnName="Country" msprop:design-time-name="768ee9d5-9f16-4986-9765-669acd0b2bf4">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Fulltimeemployees" msprop:FriendlyName="Fulltimeemployees" msprop:DbColumnName="Fulltimeemployees" msprop:design-time-name="de7b28e0-cc9f-42ab-8154-1d73742c19ca" type="xs:int" minOccurs="0" />
+                  <xs:element name="Longbusinesssummary" msprop:FriendlyName="Longbusinesssummary" msprop:DbColumnName="Longbusinesssummary" msprop:design-time-name="7f2b01a4-4642-41dc-b26b-27a18b6658cd" type="xs:string" />
+                  <xs:element name="Weight" msprop:FriendlyName="Weight" msprop:DbColumnName="Weight" msprop:design-time-name="ae43cf05-bc41-437a-b2b1-6f15edcfb58f" type="xs:double" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_sp500_index" msprop:DbTableName="sp500_index" msprop:FriendlyName="sp500_index" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="89882b52-ae21-4ede-ac29-9324e93ec63a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="column1" msprop:FriendlyName="column1" msprop:DbColumnName="column1" msprop:design-time-name="b6e155f0-224a-4523-8636-6726ebaa59a7" type="xs:dateTime" />
+                  <xs:element name="column2" msprop:FriendlyName="column2" msprop:DbColumnName="column2" msprop:design-time-name="69541ac0-5ee8-4544-beca-e7a67d72d965" type="xs:double" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_sp500_stocks" msprop:DbTableName="sp500_stocks" msprop:FriendlyName="sp500_stocks" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="ac714280-1960-4847-94d9-634569a1d2e6">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Date" msprop:FriendlyName="Date" msprop:DbColumnName="Date" msprop:design-time-name="7e7b86a6-2c5f-468e-8686-6fba97e8407b" type="xs:dateTime" />
+                  <xs:element name="Symbol" msprop:FriendlyName="Symbol" msprop:DbColumnName="Symbol" msprop:design-time-name="9f66d256-535f-4713-bb73-1f6d957baf11">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Adj_Close" msprop:FriendlyName="Adj_Close" msprop:DbColumnName="Adj_Close" msprop:design-time-name="2235971b-8eb4-44d0-a38e-7f0d2bd2e8af" type="xs:double" minOccurs="0" />
+                  <xs:element name="Close" msprop:FriendlyName="Close" msprop:DbColumnName="Close" msprop:design-time-name="7f3a3f30-1263-4aa5-9879-f463197a27d9" type="xs:double" minOccurs="0" />
+                  <xs:element name="High" msprop:FriendlyName="High" msprop:DbColumnName="High" msprop:design-time-name="241f2161-d703-454a-b718-529c71d21a81" type="xs:double" minOccurs="0" />
+                  <xs:element name="Low" msprop:FriendlyName="Low" msprop:DbColumnName="Low" msprop:design-time-name="742bd796-684c-4725-a5e3-704c9365caa6" type="xs:double" minOccurs="0" />
+                  <xs:element name="Open" msprop:FriendlyName="Open" msprop:DbColumnName="Open" msprop:design-time-name="51b94eaf-483f-4aaa-9a5c-1609a08dfbb5" type="xs:double" minOccurs="0" />
+                  <xs:element name="Volume" msprop:FriendlyName="Volume" msprop:DbColumnName="Volume" msprop:design-time-name="5108b4e9-5047-4d7e-910e-979c0da812cc" type="xs:double" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+      </xs:element>
+    </xs:schema>
+    <SP500DW xmlns="" />
+  </Schema>
+</DataSourceView>

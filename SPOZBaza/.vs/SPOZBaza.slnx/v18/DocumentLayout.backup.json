@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bogdan\\Desktop\\SPOZ projekti\\SPOZ Vezbe projekat\\SPOZBaza\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Bogdan\\Desktop\\SPOZ projekti\\SPOZ Vezbe projekat\\SPOZBaza\\SPOZBaza\\SP500DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SPOZBaza\\SP500DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SP500DW.cube [XML]",
+              "DocumentMoniker": "C:\\Users\\Bogdan\\Desktop\\SPOZ projekti\\SPOZ Vezbe projekat\\SPOZBaza\\SPOZBaza\\SP500DW.cube",
+              "RelativeDocumentMoniker": "SPOZBaza\\SP500DW.cube",
+              "ToolTip": "C:\\Users\\Bogdan\\Desktop\\SPOZ projekti\\SPOZ Vezbe projekat\\SPOZBaza\\SPOZBaza\\SP500DW.cube [XML]",
+              "RelativeToolTip": "SPOZBaza\\SP500DW.cube [XML]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJIBAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-17T15:41:02.005Z",
+              "EditorCaption": " [XML]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
