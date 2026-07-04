@@ -1,0 +1,20 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="DebugLocal" />
+    <BuildType Name="Development" />
+    <BuildType Name="Release" />
+    <Platform Name="Default" />
+  </Configurations>
+  <Project Path="../../../source/repos/SPOZ projekat/SPOZ projekat/SPOZ projekat.dwproj" Type="d2abab84-bf74-430a-b69e-9dc6d40dda17">
+    <BuildType Project="Development" />
+    <Platform Project="?" />
+    <Deploy />
+  </Project>
+  <Project Path="../../../source/repos/SPOZ projekat/SSRS deo projekta/SSRS deo projekta.rptproj">
+    <BuildType Solution="Development|*" Project="Release" />
+    <Deploy Solution="Debug|*" />
+    <Deploy Solution="Development|*" />
+    <Deploy Solution="Release|*" />
+  </Project>
+</Solution>
